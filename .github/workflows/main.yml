@@ -1,0 +1,25 @@
+name: KIT-HKA Vacancy Monitor
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Confirm monitoring system
+        run: |
+          echo "KIT-HKA Vacancy Watcher"
+          echo "Monitoring workflow is running."
+          echo "Scheduled interval: 15 minutes"
+          date -u
