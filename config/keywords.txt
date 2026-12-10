@@ -1,0 +1,69 @@
+# POSITION KEYWORDS
+HiWi
+Hiwi
+Studentische Hilfskraft
+Wissenschaftliche Hilfskraft
+Studentische Beschäftigte
+Studentische Mitarbeit
+Student Assistant
+Research Assistant
+Student Research Assistant
+Research Student
+SHK
+WHK
+Hilfswissenschaftler
+Tutor
+Research Intern
+
+# ARTIFICIAL INTELLIGENCE
+Artificial Intelligence
+Künstliche Intelligenz
+Machine Learning
+Maschinelles Lernen
+Deep Learning
+Generative AI
+Generative KI
+LLM
+Large Language Models
+RAG
+Retrieval Augmented Generation
+Agentic AI
+Computer Vision
+Natural Language Processing
+NLP
+
+# SOFTWARE ENGINEERING
+Software Engineering
+Softwareentwicklung
+Python
+Java
+C++
+JavaScript
+TypeScript
+Backend Development
+Full Stack
+Web Development
+React
+Node.js
+Spring Boot
+
+# DATA AND CLOUD
+Data Science
+Data Engineering
+Data Analytics
+SQL
+Database
+Cloud Computing
+Azure
+AWS
+Distributed Systems
+
+# OTHER RESEARCH AREAS
+Information Retrieval
+Cybersecurity
+IT Security
+Automation
+Robotics
+Neural Networks
+Knowledge Graphs
+Information Systems
